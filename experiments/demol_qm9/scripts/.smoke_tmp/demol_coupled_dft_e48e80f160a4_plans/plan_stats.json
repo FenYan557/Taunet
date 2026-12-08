@@ -1,0 +1,9 @@
+{
+  "cache": "E:\\deeplearn\\创新创业\\Chem-dbscan\\demol_qm9\\scripts\\.smoke_tmp\\demol_coupled_dft_e48e80f160a4",
+  "rows": 16,
+  "rotatable_bonds": 31,
+  "stretch_ops": 183,
+  "angle_ops": 183,
+  "quad_ops": 31,
+  "rot_per_mol_mean": 1.9375
+}
